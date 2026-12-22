@@ -6,6 +6,8 @@
 <sup>2</sup> School of Artificial Intelligence, University of Chinese Academy of Sciences<br>
 <sup>∗</sup> Corresponding author
 
+**[Project page](https://hea1or.github.io/PER/)** · **[Paper (PDF)](https://hea1or.github.io/PER/PER.pdf)**
+
 [Method](#method) · [Results](#results) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation) · [Baselines](#baselines)
 
 **PER** is a vision–language–action policy that learns when and where to look during bimanual manipulation. As one arm manipulates an object, the other can move its wrist camera to keep the interaction in view. The arms can exchange roles or manipulate together within a single action chunk.

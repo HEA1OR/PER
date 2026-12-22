@@ -1,0 +1,46 @@
+name: Link the published PER preprint
+
+on:
+  schedule:
+    - cron: '37 1,4,7,12,16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/arxiv.yml, .github/scripts/link_arxiv.py]
+
+concurrency:
+  group: per-arxiv-readme
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository == 'HEA1OR/PER' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      verified: ${{ steps.link.outputs.verified }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - id: link
+        run: python3 -I .github/scripts/link_arxiv.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  finish:
+    needs: publish
+    if: needs.publish.outputs.verified == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Stop this one-time publication watch
+        run: gh api --method PUT repos/HEA1OR/PER/actions/workflows/arxiv.yml/disable
+        env:
+          GH_TOKEN: ${{ github.token }}

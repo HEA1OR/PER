@@ -4,7 +4,7 @@
 
 <sup>1</sup> Institute of Automation, Chinese Academy of Sciences<br>
 <sup>2</sup> School of Artificial Intelligence, University of Chinese Academy of Sciences<br>
-<sup>∗</sup> Corresponding author · [Wanting Li](mailto:wanting.li@ia.ac.cn)
+<sup>∗</sup> Corresponding author
 
 [Method](#method) · [Results](#results) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation) · [Baselines](#baselines)
 

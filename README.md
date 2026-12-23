@@ -6,7 +6,7 @@
 <sup>2</sup> School of Artificial Intelligence, University of Chinese Academy of Sciences<br>
 <sup>∗</sup> Corresponding author
 
-**[Project page](https://hea1or.github.io/PER/)** · **[Paper (PDF)](https://hea1or.github.io/PER/PER.pdf)**
+**[Project page](https://hea1or.github.io/PER/)** · **[arXiv](https://arxiv.org/abs/2612.37531)** · **[Paper (PDF)](https://hea1or.github.io/PER/PER.pdf)**
 
 [Method](#method) · [Results](#results) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation) · [Baselines](#baselines)
 
